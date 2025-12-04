@@ -1,0 +1,53 @@
+.main-content {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.nav-link {
+  margin-right: 15px;
+}
+
+.product-list li {
+  margin-bottom: 12px;
+  list-style-type: decimal;
+}
+
+.commitments-list li {
+  margin-bottom: 10px;
+}
+
+.commitments-list li[value="disc"] {
+  list-style-type: disc;
+}
+
+.commitments-list li[value="square"] {
+  list-style-type: square;
+}
+
+.footer-text {
+  display: block;
+  margin-top: 25px;
+  font-size: 14px;
+  color: #333;
+}
+
+#marquee1 {
+  font-size: 16px;
+  padding: 12px;
+  color: #2c5f2d;
+}
+
+#store-details dt {
+  margin-top: 12px;
+}
+
+.menu-item {
+  margin: 12px 0;
+}
+
+.command-link {
+  color: #888;
+  cursor: not-allowed;
+}
